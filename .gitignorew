@@ -1,0 +1,44 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Conda / Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+data/raw/*
+data/processed/*
+
+# Model weights
+models/*.keras
+models/*.h5
+models/*.pkl
+models/*.weights.h5
+
+# Logs
+logs/*
+mlruns/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment secrets
+.env
+.env.*
+
+# Keep placeholders
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!models/.gitkeep
